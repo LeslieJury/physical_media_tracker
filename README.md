@@ -12,7 +12,7 @@ The application provides a menu with options to view the collection, add a media
 
 [Software Demo Video](https://www.youtube.com/watch?v=pnKsJie1Bdw)
 
-Replace the link above with the YouTube URL for the completed demonstration. The demonstration should show the menu, viewing records, adding a record, updating a record, deleting a test record, and a brief explanation of the database and code.
+The demonstration shows the menu, viewing records, adding a record, updating a record, deleting a test record, and a brief explanation of the database and code.
 
 ## Relational Database
 
